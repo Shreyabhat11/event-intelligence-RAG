@@ -1,0 +1,11 @@
+User Query
+    ↓
+Query Router
+    ↓
+ ┌───────────────┬───────────────┐
+ │               │               │
+SQL Handler   Hybrid Retriever   RAG
+ │               │               │
+ │         SQL Filter + Vector   │
+ │               │               │
+ └──────→ Final Response ←───────┘
